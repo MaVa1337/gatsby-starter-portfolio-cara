@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Praktikumszeugnis – Anastasia Fröse</title>
+<style>
+  :root {
+    --accent: #1a3a5c;
+    --text: #1c1c1c;
+    --muted: #555;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .page {
+    background: #fff;
+    width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    padding: 28mm 24mm 24mm 24mm;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.15);
+    position: relative;
+  }
+  /* Briefkopf */
+  .letterhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 12px;
+    margin-bottom: 6px;
+  }
+  .brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--accent);
+  }
+  .brand small {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .sender {
+    text-align: right;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  h1 {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin: 40px 0 28px 0;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    margin: 22px 0 6px 0;
+  }
+  p { margin: 0 0 12px 0; text-align: justify; }
+  .meta { font-size: 13px; }
+  .signature {
+    margin-top: 48px;
+  }
+  .sig-line {
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    width: 60mm;
+    padding-top: 4px;
+    font-size: 13px;
+  }
+  .footer {
+    position: absolute;
+    bottom: 14mm;
+    left: 24mm;
+    right: 24mm;
+    border-top: 1px solid #ddd;
+    padding-top: 8px;
+    font-size: 10px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+  .print-hint {
+    max-width: 210mm;
+    margin: 16px auto 0;
+    text-align: center;
+    font-size: 13px;
+    color: #333;
+  }
+  .print-hint button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 18mm 20mm; }
+    .print-hint { display: none; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-hint">
+  <button onclick="window.print()">Als PDF drucken / speichern</button>
+</div>
+
+<div class="page">
+
+  <div class="letterhead">
+    <div class="brand">
+      Headwind Arts
+      <small>Webdesign &middot; Corporate Identity</small>
+    </div>
+    <div class="sender">
+      Headwind Arts &middot; Inh. Marvin Vater<br>
+      Rödinghauser Straße 171<br>
+      32257 Bünde<br>
+      www.headwind-arts.de
+    </div>
+  </div>
+
+  <h1>Praktikumszeugnis</h1>
+
+  <p class="meta">
+    <strong>Frau Anastasia Fröse</strong>, geboren am 27.07.2009,
+    wohnhaft Blumenweg 7, 32584 Löhne, absolvierte in der Zeit vom
+    <strong>25.08.2025 bis zum 12.09.2025</strong> ein freiwilliges Praktikum
+    zur Berufsorientierung in unserem Unternehmen. Das Praktikum wurde in
+    Teilzeit mit einem Umfang von rund 20 Wochenstunden geleistet.
+  </p>
+
+  <h2>Das Unternehmen</h2>
+  <p>
+    Headwind Arts ist ein Kreativstudio mit den Schwerpunkten Webdesign,
+    Corporate Identity und visueller Markenkommunikation. Wir gestalten und
+    realisieren Websites, entwickeln Markenidentitäten und betreuen unsere
+    Kundinnen und Kunden in allen Fragen der visuellen Gestaltung.
+  </p>
+
+  <h2>Aufgaben und Tätigkeiten</h2>
+  <p>
+    Frau Fröse wurde während ihres Praktikums in die täglichen Abläufe unseres
+    Studios eingebunden und übernahm dabei insbesondere folgende Aufgaben:
+  </p>
+  <p style="margin-top:-4px;">
+    &bull;&nbsp; Bild- und Grafikbearbeitung sowie Erstellung von Gestaltungs­vorlagen mit Canva Pro<br>
+    &bull;&nbsp; Mitarbeit bei der Konzeption und gestalterischen Umsetzung von Websites<br>
+    &bull;&nbsp; Unterstützung bei Corporate-Identity-Projekten, u. a. bei der Entwicklung von Marken- und Gestaltungselementen<br>
+    &bull;&nbsp; Erstellung von Inhalten für Social-Media-Kanäle sowie unterstützende Recherchetätigkeiten
+  </p>
+
+  <h2>Leistungsbeurteilung</h2>
+  <p>
+    Frau Fröse zeigte sich von Beginn an interessiert, motiviert und
+    wissbegierig. Sie verfügt über eine schnelle Auffassungsgabe und konnte
+    sich rasch in neue Aufgabenstellungen und Programme einarbeiten. Ihre
+    kreativen Ideen sowie ihr Gespür für Gestaltung hoben wir besonders hervor.
+    Übertragene Aufgaben erledigte sie stets zuverlässig, sorgfältig und mit
+    zunehmender Selbstständigkeit. Die ihr übertragenen Tätigkeiten führte sie
+    <strong>stets zu unserer vollen Zufriedenheit</strong> aus.
+  </p>
+
+  <h2>Verhaltensbeurteilung</h2>
+  <p>
+    Ihr persönliches Verhalten gegenüber der Geschäftsleitung sowie gegenüber
+    Kundinnen und Kunden war zu jeder Zeit einwandfrei und vorbildlich. Sie
+    war freundlich, hilfsbereit und fügte sich sehr gut in den Arbeitsalltag
+    ein.
+  </p>
+
+  <h2>Schlussformel</h2>
+  <p>
+    Wir bedanken uns bei Frau Fröse für ihr Engagement und die gute
+    Zusammenarbeit. Für ihren weiteren persönlichen und beruflichen Werdegang
+    wünschen wir ihr viel Erfolg und alles Gute.
+  </p>
+
+  <div class="signature">
+    <p class="meta">Bünde, den 12.09.2025</p>
+    <div class="sig-line">
+      Marvin Vater<br>
+      Inhaber, Headwind Arts
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Headwind Arts &middot; Inh. Marvin Vater</span>
+    <span>Rödinghauser Straße 171 &middot; 32257 Bünde</span>
+    <span>www.headwind-arts.de</span>
+  </div>
+
+</div>
+
+</body>
+</html>
